@@ -51,5 +51,4 @@ jobs:
         with:
           email: thomas.rosen@me.com
           build_dir: dist
-          cname: "design.volt.link"
           branch: deploy_frontend
